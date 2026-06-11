@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: memoir-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: ConnectionStrings__Supabase
+        sync: false
+      - key: Jwt__Key
+        sync: false
+      - key: Jwt__Issuer
+        value: MemoirApi
+      - key: Jwt__Audience
+        value: MemoirApp
+      - key: Encryption__Key
+        sync: false

@@ -1,0 +1,39 @@
+<!--
+  Add these lines inside the <manifest> tag in android/app/src/main/AndroidManifest.xml
+  Place them BEFORE the <application> tag.
+-->
+
+<!-- Voice input -->
+<uses-permission android:name="android.permission.RECORD_AUDIO"/>
+
+<!-- Camera & image picker -->
+<uses-permission android:name="android.permission.CAMERA"/>
+<uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+<!-- For Android 12 and below -->
+<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32"/>
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28"/>
+
+<!-- Internet (already present by default in Flutter) -->
+<uses-permission android:name="android.permission.INTERNET"/>
+
+<!--
+  Also add this inside the <application> tag in AndroidManifest.xml
+  (needed for image_picker on Android 11+):
+
+  <provider
+    android:name="androidx.core.content.FileProvider"
+    android:authorities="${applicationId}.fileprovider"
+    android:exported="false"
+    android:grantUriPermissions="true">
+    <meta-data
+      android:name="android.support.FILE_PROVIDER_PATHS"
+      android:resource="@xml/file_paths" />
+  </provider>
+
+  And create android/app/src/main/res/xml/file_paths.xml with:
+
+  <?xml version="1.0" encoding="utf-8"?>
+  <paths>
+    <external-path name="external_files" path="."/>
+  </paths>
+-->

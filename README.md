@@ -6,6 +6,18 @@ A warm, elderly-friendly mobile app for preserving memories, tracking finances, 
 
 ---
 
+## 📱 Screens
+
+| Sign In | Home | Diary |
+|:---:|:---:|:---:|
+| ![Sign In](screenshots/auth.png) | ![Home](screenshots/home.png) | ![Diary](screenshots/diary.png) |
+
+| Money | Health | Safe |
+|:---:|:---:|:---:|
+| ![Money](screenshots/money.png) | ![Health](screenshots/health.png) | ![Safe](screenshots/safe.png) |
+
+---
+
 ## 📁 Project Structure
 
 ```

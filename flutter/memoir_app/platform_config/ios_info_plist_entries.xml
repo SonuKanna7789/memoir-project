@@ -1,0 +1,24 @@
+<!--
+  Add these key-value pairs inside the <dict> in ios/Runner/Info.plist
+-->
+
+<!-- Voice input -->
+<key>NSMicrophoneUsageDescription</key>
+<string>Memoir uses the microphone so you can speak your memories instead of typing.</string>
+
+<!-- Camera -->
+<key>NSCameraUsageDescription</key>
+<string>Memoir uses the camera to photograph receipts and chitti slips for automatic entry.</string>
+
+<!-- Photo library (read) -->
+<key>NSPhotoLibraryUsageDescription</key>
+<string>Memoir reads your photo library so you can attach receipts and chitti slips from your gallery.</string>
+
+<!--
+  Also set the minimum iOS deployment target to 13.0 or higher.
+  In ios/Podfile, ensure:
+    platform :ios, '13.0'
+
+  And in ios/Runner.xcodeproj/project.pbxproj:
+    IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+-->
