@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 2,
+  "appName": "Memoir",
+  "themeId": "clean-light",
+  "connectedCanvas": true,
+  "locales": [
+    "en"
+  ],
+  "locale": "en",
+  "device": "android",
+  "orientation": "portrait",
+  "appIcon": "",
+  "slidesByDevice": {
+    "iphone": [],
+    "android": [
+      {
+        "id": "s_memoir_1",
+        "layout": "hero",
+        "label": {
+          "en": "BUILD CONSISTENCY"
+        },
+        "headline": {
+          "en": "Master your\ndaily routines."
+        },
+        "screenshot": "",
+        "transforms": {
+          "device": {
+            "x": 150,
+            "y": 300,
+            "width": 678,
+            "height": 1470,
+            "rotation": 0,
+            "zIndex": 3
+          }
+        }
+      },
+      {
+        "id": "s_memoir_2",
+        "layout": "device-bottom",
+        "label": {
+          "en": "SIMPLE TRACKING"
+        },
+        "headline": {
+          "en": "Log habits\nin seconds."
+        },
+        "screenshot": "",
+        "transforms": {
+          "device": {
+            "x": 191,
+            "y": 659,
+            "width": 678,
+            "height": 1470,
+            "rotation": 0,
+            "zIndex": 3
+          }
+        }
+      },
+      {
+        "id": "s_memoir_3",
+        "layout": "device-bottom",
+        "label": {
+          "en": "DAILY INSIGHTS"
+        },
+        "headline": {
+          "en": "Watch your\nprogress grow."
+        },
+        "screenshot": "",
+        "transforms": {
+          "device": {
+            "x": 191,
+            "y": 659,
+            "width": 678,
+            "height": 1470,
+            "rotation": 0,
+            "zIndex": 3
+          }
+        }
+      },
+      {
+        "id": "s_memoir_4",
+        "layout": "device-top",
+        "label": {
+          "en": "SMART REMINDERS"
+        },
+        "headline": {
+          "en": "Never miss\na routine again."
+        },
+        "screenshot": "",
+        "inverted": true,
+        "transforms": {
+          "device": {
+            "x": 191,
+            "y": 500,
+            "width": 678,
+            "height": 1470,
+            "rotation": 0,
+            "zIndex": 3
+          }
+        }
+      },
+      {
+        "id": "s_memoir_5",
+        "layout": "device-bottom",
+        "label": {
+          "en": "STAY MOTIVATED"
+        },
+        "headline": {
+          "en": "Celebrate wins,\nbreak streaks."
+        },
+        "screenshot": "",
+        "transforms": {
+          "device": {
+            "x": 191,
+            "y": 659,
+            "width": 678,
+            "height": 1470,
+            "rotation": 0,
+            "zIndex": 3
+          }
+        }
+      },
+      {
+        "id": "s_memoir_6",
+        "layout": "two-devices",
+        "label": {
+          "en": "FLEXIBLE GOALS"
+        },
+        "headline": {
+          "en": "Create habits\nthat fit your life."
+        },
+        "screenshot": "",
+        "screenshotSecondary": "",
+        "transforms": {
+          "device": {
+            "x": 143,
+            "y": 569,
+            "width": 610,
+            "height": 1323,
+            "rotation": 0,
+            "zIndex": 3
+          },
+          "deviceSecondary": {
+            "x": 280,
+            "y": 525,
+            "width": 678,
+            "height": 1470,
+            "rotation": 0,
+            "zIndex": 2
+          }
+        }
+      },
+      {
+        "id": "s_memoir_7",
+        "layout": "hero",
+        "label": {
+          "en": "DOWNLOAD TODAY"
+        },
+        "headline": {
+          "en": "Start building\nbetter habits."
+        },
+        "screenshot": "",
+        "transforms": {
+          "device": {
+            "x": 221,
+            "y": 677,
+            "width": 678,
+            "height": 1470,
+            "rotation": 0,
+            "zIndex": 3
+          }
+        }
+      }
+    ],
+    "ipad": [],
+    "android-7": [],
+    "android-10": [],
+    "feature-graphic": [
+      {
+        "id": "s_memoir_fg",
+        "layout": "feature-graphic",
+        "label": {},
+        "headline": {
+          "en": "Master your\ndaily routines."
+        },
+        "screenshot": ""
+      }
+    ]
+  },
+  "crossScreenMockupsByDevice": {
+    "iphone": [],
+    "ipad": [],
+    "android": [],
+    "android-7": [],
+    "android-10": [],
+    "feature-graphic": []
+  }
+}
